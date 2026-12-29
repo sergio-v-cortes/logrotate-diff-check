@@ -1,0 +1,1 @@
+Inspects git diff streams on stdin for HTTP cache logrotate changes, reporting syntax issues on stderr with strict non-zero exit codes.
